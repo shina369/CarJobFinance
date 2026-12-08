@@ -185,3 +185,14 @@ dev_dependencies:
 - Drift: https://drift.simonbinder.eu/
 - Freezed: https://pub.dev/packages/freezed
 - GoRouter: https://pub.dev/packages/go_router
+
+## Comando do dono: "perfeito"
+
+Quando o dono responder apenas "perfeito" (nada mais na mensagem) depois de uma mudança ou verificação, faça o seguinte:
+
+1. Veja `git status`. Adicione só os arquivos que fazem parte da mudança. Nunca adicione `.env`, `.env.local` ou qualquer arquivo com segredos.
+2. Faça commit na branch atual com mensagem convencional, terminando com a linha de atribuição da sessão.
+3. Faça push da branch.
+4. Abra um pull request para `main` e faça o merge. Nunca faça push direto na `main`.
+
+Pare e avise o dono em vez de continuar se: `git status` mostrar mudanças que ele não esperava; alguma verificação falhar; a branch atual for `main`; ou a mensagem tiver qualquer coisa além de "perfeito". Outros textos precisam de instrução própria.
