@@ -1,6 +1,6 @@
 # Project Status — CarJobFinance
 
-> Atualizado: 2026-12-08 | Branch: chore/store-screenshots | Deploy: nenhum confirmado (versão 1.0.0+8 preparada)
+> Atualizado: 2026-12-09 | Branch: master | Deploy: nenhum confirmado (versão 1.0.0+8 preparada)
 
 ## ✅ Feito (Production-Ready)
 - [x] Premium: limite de lembretes gratuitos e personalização bloqueada para quem não é premium (PR #4)
@@ -28,12 +28,14 @@
 Sem issues registadas nesta revisão.
 
 ## 📋 Backlog Priorizado
-Sem itens registados nesta revisão.
+### Alta
+1. Testes: `settings_page_test` cria uma `AppDatabase()` real a cada pump (aviso do drift "created multiple times"). Sobrescrever `appDatabaseProvider` com `AppDatabase.memory()` e fechar no teardown.
 
 ## 📊 Métricas / Health
 | Métrica | Valor | Meta |
 |---------|-------|------|
-| Testes | não medido nesta revisão | todos a passar |
+| Testes | 408 a passar (`flutter test`, 2026-12-09) | todos a passar |
+| Análise | `flutter analyze` sem issues (2026-12-09) | sem issues |
 
 ## 🏗️ Decisões de Arquitetura Pendentes
 Nenhuma registada.
