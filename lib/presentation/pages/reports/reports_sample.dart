@@ -5,26 +5,40 @@ import 'dart:ui' show ImageFilter;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../../core/l10n/currency_provider.dart' as currency_pkg;
 import '../../../core/l10n/language_provider.dart';
 import '../../../core/l10n/strings.dart';
+import '../../../core/settings/locale_helper.dart';
 import '../../widgets/premium_gate.dart';
 import 'reports_page.dart';
 
 /// Made-up figures; the user's rides and expenses are never read here.
+/// Amounts are a month in BRL, scaled to the user's currency so the sample
+/// looks plausible anywhere.
 class ReportsSampleData {
   const ReportsSampleData._();
 
-  static const earnings = r'R$ 3.456,78';
-  static const commissions = r'R$ 691,36';
-  static const otherExpenses = r'R$ 812,40';
-  static const totalExpenses = r'R$ 1.503,76';
-  static const netProfit = r'R$ 1.953,02';
-  static const rides = '87';
-  static const distance = '1234.5 km';
-  static const hours = '98.0h';
-  static const perKm = r'R$ 2,80/km';
-  static const perHour = r'R$ 35,27/h';
-  static const perRide = r'R$ 39,73';
+  static const earningsBrl = 3456.78;
+  static const commissionsBrl = 691.36;
+  static const otherExpensesBrl = 812.40;
+  static const rides = 87;
+  static const distanceKm = 1234.5;
+  static const hours = 98.0;
+
+  static const _unitsPerBrl = {
+    'BRL': 1.0,
+    'EUR': 0.17,
+    'USD': 0.18,
+    'MXN': 3.4,
+    'COP': 700.0,
+    'CLP': 170.0,
+    'ARS': 250.0,
+    'IDR': 3000.0,
+    'INR': 16.0,
+  };
+
+  static double unitsPerBrl(String currencyCode) =>
+      _unitsPerBrl[currencyCode] ?? 1.0;
 }
 
 class ReportsLockedPreview extends ConsumerWidget {
@@ -112,7 +126,15 @@ class _SampleBody extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final lang = ref.watch(appLanguageProvider);
+    final currency = ref.watch(currency_pkg.appCurrencyProvider);
     final titleStyle = Theme.of(context).textTheme.titleLarge;
+
+    final rate = ReportsSampleData.unitsPerBrl(currency.code);
+    String money(double brl) =>
+        LocalizedCurrency.formatFor(brl * rate, currency);
+    const earnings = ReportsSampleData.earningsBrl;
+    const totalExpenses =
+        ReportsSampleData.commissionsBrl + ReportsSampleData.otherExpensesBrl;
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -127,30 +149,30 @@ class _SampleBody extends ConsumerWidget {
                 const SizedBox(height: 16),
                 ReportSummaryRow(
                   label: lang.tr('reports.totalEarnings'),
-                  value: ReportsSampleData.earnings,
+                  value: money(earnings),
                   isPositive: true,
                 ),
                 ReportSummaryRow(
                   label: lang.tr('reports.commissions'),
-                  value: ReportsSampleData.commissions,
+                  value: money(ReportsSampleData.commissionsBrl),
                   isPositive: false,
                   isLightValue: true,
                 ),
                 ReportSummaryRow(
                   label: lang.tr('reports.otherExpenses'),
-                  value: ReportsSampleData.otherExpenses,
+                  value: money(ReportsSampleData.otherExpensesBrl),
                   isPositive: false,
                   isLightValue: true,
                 ),
                 ReportSummaryRow(
                   label: lang.tr('reports.totalExpenses'),
-                  value: ReportsSampleData.totalExpenses,
+                  value: money(totalExpenses),
                   isPositive: false,
                 ),
                 const Divider(),
                 ReportSummaryRow(
                   label: lang.tr('reports.netProfit'),
-                  value: ReportsSampleData.netProfit,
+                  value: money(earnings - totalExpenses),
                   isPositive: true,
                   isTotal: true,
                 ),
@@ -169,27 +191,27 @@ class _SampleBody extends ConsumerWidget {
                 const SizedBox(height: 16),
                 ReportMetricRow(
                   label: lang.tr('reports.ridesDone'),
-                  value: ReportsSampleData.rides,
+                  value: '${ReportsSampleData.rides}',
                 ),
                 ReportMetricRow(
                   label: lang.tr('reports.totalKm'),
-                  value: ReportsSampleData.distance,
+                  value: '${ReportsSampleData.distanceKm} km',
                 ),
                 ReportMetricRow(
                   label: lang.tr('reports.hoursWorked'),
-                  value: ReportsSampleData.hours,
+                  value: '${ReportsSampleData.hours.toStringAsFixed(1)}h',
                 ),
                 ReportMetricRow(
                   label: lang.tr('reports.avgPerKm'),
-                  value: ReportsSampleData.perKm,
+                  value: '${money(earnings / ReportsSampleData.distanceKm)}/km',
                 ),
                 ReportMetricRow(
                   label: lang.tr('reports.avgPerHour'),
-                  value: ReportsSampleData.perHour,
+                  value: '${money(earnings / ReportsSampleData.hours)}/h',
                 ),
                 ReportMetricRow(
                   label: lang.tr('reports.avgPerRide'),
-                  value: ReportsSampleData.perRide,
+                  value: money(earnings / ReportsSampleData.rides),
                 ),
               ],
             ),

@@ -89,6 +89,7 @@ void main() {
     bool? premium,
     bool signedIn = false,
     Duration? resolveTimeout,
+    AppCurrency currency = _brl,
   }) async {
     tester.view.physicalSize = const Size(800, 2000);
     tester.view.devicePixelRatio = 1;
@@ -108,7 +109,7 @@ void main() {
         ),
       rideRepositoryProvider.overrideWithValue(rides),
       expenseRepositoryProvider.overrideWithValue(expenses),
-      currency_pkg.appCurrencyProvider.overrideWithValue(_brl),
+      currency_pkg.appCurrencyProvider.overrideWithValue(currency),
     ]);
     addTearDown(container.dispose);
     if (signedIn) {
@@ -165,6 +166,48 @@ void main() {
         findsWidgets,
       );
     });
+
+    testWidgets('sample in BRL keeps its figures', (tester) async {
+      await pumpReports(tester, premium: false);
+      await tester.pumpAndSettle();
+
+      for (final value in [
+        'R\$ 3.456,78',
+        'R\$ 691,36',
+        'R\$ 812,40',
+        'R\$ 1.503,76',
+        'R\$ 1.953,02',
+        'R\$ 2,80/km',
+        'R\$ 35,27/h',
+        'R\$ 39,73',
+      ]) {
+        expect(find.text(value), findsOneWidget, reason: value);
+      }
+    });
+
+    for (final (country, earnings) in [
+      ('US', '\$ 622.22'),
+      ('ID', 'Rp 10.370.340,00'),
+    ]) {
+      testWidgets('sample earnings in $country read $earnings', (tester) async {
+        await pumpReports(tester,
+            premium: false, currency: defaultCurrencyForCountry(country));
+        await tester.pumpAndSettle();
+
+        expect(find.text(earnings), findsOneWidget);
+      });
+    }
+
+    for (final currency in SUPPORTED_CURRENCIES.where((c) => c.code != 'BRL')) {
+      testWidgets('sample shows no reais for ${currency.formatTag}',
+          (tester) async {
+        await pumpReports(tester, premium: false, currency: currency);
+        await tester.pumpAndSettle();
+
+        expect(find.textContaining('R\$'), findsNothing);
+        expect(find.textContaining('${currency.symbol} '), findsWidgets);
+      });
+    }
 
     testWidgets('upgrade button opens the paywall', (tester) async {
       await pumpReports(tester, premium: false);
