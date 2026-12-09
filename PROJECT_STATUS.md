@@ -21,7 +21,7 @@
 - [x] Criar o projeto no RevenueCat: entitlement `premium` e offering com o plano anual — https://app.revenuecat.com/
 - [x] Configurar o webhook do RevenueCat para a Edge Function do Supabase e guardar as chaves no `.env` local e nos secrets do Supabase (nunca no repositório)
 - [x] Teste manual de compra no Android com licenciados de teste do Play Console (só funciona com build assinado enviado à Play)
-- [ ] Rever os textos finais dos benefícios e da amostra borrada em cada idioma
+- [x] Rever os textos finais dos benefícios e da amostra borrada em cada idioma
 - [ ] Escolher o visual do paywall e do cadeado, seguindo o tema atual do app
 
 ## 🐛 Known Issues
