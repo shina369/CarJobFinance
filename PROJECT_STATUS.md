@@ -22,7 +22,7 @@
 - [x] Configurar o webhook do RevenueCat para a Edge Function do Supabase e guardar as chaves no `.env` local e nos secrets do Supabase (nunca no repositório)
 - [x] Teste manual de compra no Android com licenciados de teste do Play Console (só funciona com build assinado enviado à Play)
 - [x] Rever os textos finais dos benefícios e da amostra borrada em cada idioma
-- [ ] Escolher o visual do paywall e do cadeado, seguindo o tema atual do app
+- [x] Escolher o visual do paywall e do cadeado, seguindo o tema atual do app
 
 ## 🐛 Known Issues
 Sem issues registadas nesta revisão.
