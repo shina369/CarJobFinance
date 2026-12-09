@@ -17,7 +17,7 @@
 | Premium em produção: produtos, RevenueCat e webhook | Contas Play Console e RevenueCat (dono, ver 🙋) | — |
 
 ## 🙋 Só o dono
-- [ ] Criar os produtos de assinatura no Play Console: plano base anual com 7 dias grátis, app na faixa de teste interna — https://play.google.com/console
+- [x] Criar os produtos de assinatura no Play Console: plano base anual com 7 dias grátis, app na faixa de teste interna — https://play.google.com/console
 - [ ] Criar o projeto no RevenueCat: entitlement `premium` e offering com o plano anual — https://app.revenuecat.com/
 - [ ] Configurar o webhook do RevenueCat para a Edge Function do Supabase e guardar as chaves no `.env` local e nos secrets do Supabase (nunca no repositório)
 - [ ] Teste manual de compra no Android com licenciados de teste do Play Console (só funciona com build assinado enviado à Play)
