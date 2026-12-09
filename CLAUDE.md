@@ -193,6 +193,6 @@ Quando o dono responder apenas "perfeito" (nada mais na mensagem) depois de uma 
 1. Veja `git status`. Adicione só os arquivos que fazem parte da mudança. Nunca adicione `.env`, `.env.local` ou qualquer arquivo com segredos.
 2. Faça commit na branch atual com mensagem convencional, terminando com a linha de atribuição da sessão.
 3. Faça push da branch.
-4. Abra um pull request para `main` e faça o merge. Nunca faça push direto na `main`.
+4. Abra um pull request para `master` e faça o merge. Nunca faça push direto na `master`.
 
-Pare e avise o dono em vez de continuar se: `git status` mostrar mudanças que ele não esperava; alguma verificação falhar; a branch atual for `main`; ou a mensagem tiver qualquer coisa além de "perfeito". Outros textos precisam de instrução própria.
+Pare e avise o dono em vez de continuar se: `git status` mostrar mudanças que ele não esperava; alguma verificação falhar; a branch atual for `master`; ou a mensagem tiver qualquer coisa além de "perfeito". Outros textos precisam de instrução própria.
