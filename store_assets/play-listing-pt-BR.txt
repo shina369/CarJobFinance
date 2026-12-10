@@ -1,12 +1,12 @@
 TÍTULO (máx. 30 caracteres)
-CarJobFinance
+CarJob - Driver Finances
 
 DESCRIÇÃO CURTA (máx. 80 caracteres)
 Controle ganhos, despesas e corridas. Veja quanto sobra no dia, semana e mês.
 
 DESCRIÇÃO COMPLETA (máx. 4000 caracteres)
 
-CarJobFinance é o app para motoristas de aplicativo que querem saber quanto realmente sobra no fim do dia.
+CarJob - Driver Finances é o app para motoristas de aplicativo que querem saber quanto realmente sobra no fim do dia.
 
 Registre cada corrida e cada despesa em poucos toques e acompanhe o resultado no painel.
 
@@ -33,4 +33,4 @@ Privacidade
 • Política de privacidade: https://shina369.github.io/carjobfinance-site/privacy.html
 • Exclusão de conta: https://shina369.github.io/carjobfinance-site/delete-account.html
 
-O CarJobFinance é uma ferramenta de organização. Não oferece consultoria financeira, contábil ou tributária, e não tem vínculo com plataformas de transporte.
+O CarJob - Driver Finances é uma ferramenta de organização. Não oferece consultoria financeira, contábil ou tributária, e não tem vínculo com plataformas de transporte.

@@ -24,7 +24,7 @@
 ## 🙋 Só o dono
 - [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (repositório `carjobfinance-site`): https://shina369.github.io/carjobfinance-site/privacy.html e https://shina369.github.io/carjobfinance-site/delete-account.html
 - [x] Colar os URLs acima na Play Console (política de privacidade e página de exclusão de conta)
-- [ ] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
+- [x] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
 - [x] Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios (sem anúncios) na Play Console
 - [ ] Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console (decisão: manter; o código cai para alarmes inexatos se a permissão for negada)
 - [ ] Enviar o AAB (`flutter build appbundle --release`) para a faixa de teste interna — https://play.google.com/console
