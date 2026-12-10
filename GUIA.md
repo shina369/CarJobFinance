@@ -99,7 +99,8 @@ class FinancialSummary {
 # Executar app
 flutter run
 
-# Build release
+# Build release (Play Store exige AAB; APK só para testes locais)
+flutter build appbundle --release
 flutter build apk --release
 flutter build ios --release
 

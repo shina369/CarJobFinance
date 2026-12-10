@@ -86,7 +86,7 @@ class AppDatabase extends _$AppDatabase {
 | `flutter analyze` | Análise estática |
 | `dart format .` | Formata código |
 | `dart run build_runner build --delete-conflicting-outputs` | Gera código (Freezed, Drift) |
-| `flutter build apk --release` | Build Android release |
+| `flutter build appbundle --release` | Build Android release para a Play Store (AAB, assinado com `android/key.properties`) |
 
 ## Tarefas Comuns
 
