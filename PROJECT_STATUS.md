@@ -22,8 +22,8 @@
 | Publicar na Google Play | Consola Play (dono, ver 🙋) | — |
 
 ## 🙋 Só o dono
-- [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (branch `gh-pages`): https://shina369.github.io/CarJobFinance/privacy.html e https://shina369.github.io/CarJobFinance/delete-account.html
-- [ ] Colar os URLs acima na Play Console (política de privacidade e página de exclusão de conta)
+- [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (repositório `carjobfinance-site`): https://shina369.github.io/carjobfinance-site/privacy.html e https://shina369.github.io/carjobfinance-site/delete-account.html
+- [x] Colar os URLs acima na Play Console (política de privacidade e página de exclusão de conta)
 - [ ] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
 - [ ] Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios (sem anúncios) na Play Console
 - [ ] Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console (decisão: manter; o código cai para alarmes inexatos se a permissão for negada)
