@@ -20,11 +20,6 @@
 | Item | Blocker | ETA |
 |------|---------|-----|
 | Publicar na Google Play | Consola Play (dono, ver 🙋) | — |
-| Colar os URLs de privacidade e de exclusão de conta na Play Console | Consola Play (dono) | — |
-| Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console | Consola Play (dono) | — |
-| Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios | Consola Play (dono) | — |
-| Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console | Consola Play (dono) | — |
-| Enviar o AAB para a faixa de teste interna | Consola Play (dono) | — |
 
 ## 🙋 Só o dono
 - [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (branch `gh-pages`): https://shina369.github.io/CarJobFinance/privacy.html e https://shina369.github.io/CarJobFinance/delete-account.html
@@ -32,6 +27,7 @@
 - [ ] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
 - [ ] Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios (sem anúncios) na Play Console
 - [ ] Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console (decisão: manter; o código cai para alarmes inexatos se a permissão for negada)
+- [ ] Enviar o AAB (`flutter build appbundle --release`) para a faixa de teste interna — https://play.google.com/console
 - [x] Confirmar se a conta de developer exige teste fechado de 14 dias com 12 testadores antes da produção (pedido de acesso à produção já disponível no Play Console)
 - [x] Criar os produtos de assinatura no Play Console: plano base anual com 7 dias grátis, app na faixa de teste interna — https://play.google.com/console
 - [x] Criar o projeto no RevenueCat: entitlement `premium` e offering com o plano anual — https://app.revenuecat.com/
