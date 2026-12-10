@@ -27,7 +27,7 @@
 - [ ] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
 - [ ] Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios (sem anúncios) na Play Console
 - [ ] Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console (decisão: manter; o código cai para alarmes inexatos se a permissão for negada)
-- [ ] Confirmar se a conta de developer exige teste fechado de 14 dias com 12 testadores antes da produção
+- [x] Confirmar se a conta de developer exige teste fechado de 14 dias com 12 testadores antes da produção (pedido de acesso à produção já disponível no Play Console)
 - [x] Criar os produtos de assinatura no Play Console: plano base anual com 7 dias grátis, app na faixa de teste interna — https://play.google.com/console
 - [x] Criar o projeto no RevenueCat: entitlement `premium` e offering com o plano anual — https://app.revenuecat.com/
 - [x] Configurar o webhook do RevenueCat para a Edge Function do Supabase e guardar as chaves no `.env` local e nos secrets do Supabase (nunca no repositório)
