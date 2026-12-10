@@ -13,6 +13,8 @@
 - [x] Finais de linha LF para ficheiros Swift (PR #6)
 - [x] Capturas de ecrã de telemóvel da Play Store atualizadas (`store_assets/screenshots`)
 - [x] Testes: `settings_page_test` deixa de criar `AppDatabase` real (sem aviso do drift nesse ficheiro)
+- [x] Testes: todos os testes usam `AppDatabase` em memória; `flutter test` sem avisos "created multiple times" do drift (2026-12-10)
+- [x] Textos da listagem da Play Store em pt-BR (`store_assets/play-listing-pt-BR.txt`)
 
 ## 🚧 Em Progresso / Próximo
 | Item | Blocker | ETA |
@@ -22,6 +24,7 @@
 ## 🙋 Só o dono
 - [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (branch `gh-pages`): https://shina369.github.io/CarJobFinance/privacy.html e https://shina369.github.io/CarJobFinance/delete-account.html
 - [ ] Colar os URLs acima na Play Console (política de privacidade e página de exclusão de conta)
+- [ ] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
 - [ ] Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios (sem anúncios) na Play Console
 - [ ] Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console (decisão: manter; o código cai para alarmes inexatos se a permissão for negada)
 - [ ] Confirmar se a conta de developer exige teste fechado de 14 dias com 12 testadores antes da produção
@@ -39,7 +42,7 @@ Sem issues registadas nesta revisão.
 ### Alta
 Sem itens.
 ### Média
-1. Testes: os restantes ficheiros de widget ainda criam `AppDatabase()` real (aviso do drift "created multiple times", 14 ocorrências em `flutter test`).
+Sem itens.
 
 ## 📊 Métricas / Health
 | Métrica | Valor | Meta |

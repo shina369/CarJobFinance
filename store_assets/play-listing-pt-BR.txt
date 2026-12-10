@@ -1,0 +1,36 @@
+TÍTULO (máx. 30 caracteres)
+CarJobFinance
+
+DESCRIÇÃO CURTA (máx. 80 caracteres)
+Controle ganhos, despesas e corridas. Veja quanto sobra no dia, semana e mês.
+
+DESCRIÇÃO COMPLETA (máx. 4000 caracteres)
+
+CarJobFinance é o app para motoristas de aplicativo que querem saber quanto realmente sobra no fim do dia.
+
+Registre cada corrida e cada despesa em poucos toques e acompanhe o resultado no painel.
+
+Recursos
+• Painel com resumo diário, semanal e mensal de ganhos, despesas e lucro
+• Corridas com valor, quilometragem, tempo, plataforma e tipo de corrida
+• Despesas por categoria, como combustível, manutenção, lavagem e alimentação, com opção de despesa recorrente
+• Lembretes para registrar o seu dia (com limite no plano gratuito)
+• Idiomas: português, inglês, espanhol e hindi. Moedas de vários países
+
+Premium (assinatura)
+• Relatórios completos de ganhos e despesas
+• Exportação em CSV e PDF
+• Metas de lucro mês a mês
+• Backup na nuvem vinculado à sua conta
+• Lembretes ilimitados e personalizados
+
+A assinatura anual inclui 7 dias grátis. Depois do período de teste, ela renova automaticamente até ser cancelada na Google Play. O valor é mostrado antes de você confirmar a compra.
+
+Privacidade
+• Seus registros ficam no seu aparelho.
+• Para usar o app, você cria uma conta com e-mail e senha. O backup na nuvem, quando ativo, fica na sua conta.
+• Não há anúncios nem rastreamento.
+• Política de privacidade: https://shina369.github.io/CarJobFinance/privacy.html
+• Exclusão de conta: https://shina369.github.io/CarJobFinance/delete-account.html
+
+O CarJobFinance é uma ferramenta de organização. Não oferece consultoria financeira, contábil ou tributária, e não tem vínculo com plataformas de transporte.
