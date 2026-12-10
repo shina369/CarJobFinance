@@ -1,6 +1,6 @@
 # Project Status — CarJobFinance
 
-> Atualizado: 2026-12-09 | Branch: master | Deploy: nenhum confirmado (versão 1.0.0+8 preparada)
+> Atualizado: 2026-12-10 | Branch: master | Deploy: nenhum confirmado (versão 1.0.0+8 preparada)
 
 ## ✅ Feito (Production-Ready)
 - [x] Premium: limite de lembretes gratuitos e personalização bloqueada para quem não é premium (PR #4)
@@ -10,6 +10,7 @@
 - [x] Versão 1.0.0+8 (PR #5)
 - [x] Finais de linha LF para ficheiros Swift (PR #6)
 - [x] Capturas de ecrã de telemóvel da Play Store atualizadas (`store_assets/screenshots`)
+- [x] Testes: `settings_page_test` deixa de criar `AppDatabase` real (sem aviso do drift nesse ficheiro)
 
 ## 🚧 Em Progresso / Próximo
 | Item | Blocker | ETA |
@@ -29,13 +30,15 @@ Sem issues registadas nesta revisão.
 
 ## 📋 Backlog Priorizado
 ### Alta
-1. Testes: `settings_page_test` cria uma `AppDatabase()` real a cada pump (aviso do drift "created multiple times"). Sobrescrever `appDatabaseProvider` com `AppDatabase.memory()` e fechar no teardown.
+Sem itens.
+### Média
+1. Testes: os restantes ficheiros de widget ainda criam `AppDatabase()` real (aviso do drift "created multiple times", 14 ocorrências em `flutter test`).
 
 ## 📊 Métricas / Health
 | Métrica | Valor | Meta |
 |---------|-------|------|
-| Testes | 408 a passar (`flutter test`, 2026-12-09) | todos a passar |
-| Análise | `flutter analyze` sem issues (2026-12-09) | sem issues |
+| Testes | 420 a passar (`flutter test`, 2026-12-10) | todos a passar |
+| Análise | `flutter analyze` sem issues (2026-12-10) | sem issues |
 
 ## 🏗️ Decisões de Arquitetura Pendentes
 Nenhuma registada.
