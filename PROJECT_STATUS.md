@@ -19,7 +19,12 @@
 ## 🚧 Em Progresso / Próximo
 | Item | Blocker | ETA |
 |------|---------|-----|
-| Publicar na Google Play: URLs públicos de privacidade e exclusão de conta, Data safety, textos e email de suporte da listagem, AAB no track interno | Consola Play (dono, ver 🙋) | — |
+| Publicar na Google Play | Consola Play (dono, ver 🙋) | — |
+| Colar os URLs de privacidade e de exclusão de conta na Play Console | Consola Play (dono) | — |
+| Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console | Consola Play (dono) | — |
+| Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios | Consola Play (dono) | — |
+| Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console | Consola Play (dono) | — |
+| Enviar o AAB para a faixa de teste interna | Consola Play (dono) | — |
 
 ## 🙋 Só o dono
 - [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (branch `gh-pages`): https://shina369.github.io/CarJobFinance/privacy.html e https://shina369.github.io/CarJobFinance/delete-account.html
