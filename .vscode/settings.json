@@ -16,5 +16,6 @@
     "**/build": true,
     "**/.dart_tool": true,
     "**/pubspec.lock": true
-  }
+  },
+  "python.terminal.useEnvFile": true
 }
