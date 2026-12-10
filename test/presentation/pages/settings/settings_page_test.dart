@@ -39,6 +39,10 @@ class _InMemoryAppDao implements AppDao {
   }
 
   @override
+  Future<List<PlatformState>> getPlatformStatesFor(String countryCode) async =>
+      [];
+
+  @override
   dynamic noSuchMethod(Invocation invocation) =>
       throw UnimplementedError('InMemoryAppDao');
 }
@@ -102,6 +106,7 @@ void main() {
         dataControllerProvider.overrideWithValue(data),
         appLanguageProvider.overrideWithValue(ptBr),
         languageDaoProvider.overrideWithValue(_InMemoryAppDao()),
+        appDaoProviderForSettings.overrideWithValue(_InMemoryAppDao()),
         appSettingsProvider
             .overrideWith((ref) => AppSettingsNotifier.forTesting(
                   _InMemoryAppDao(),
@@ -255,6 +260,7 @@ void main() {
         dataControllerProvider.overrideWithValue(data),
         appLanguageProvider.overrideWithValue(ptBr),
         languageDaoProvider.overrideWithValue(_InMemoryAppDao()),
+        appDaoProviderForSettings.overrideWithValue(_InMemoryAppDao()),
         appSettingsProvider
             .overrideWith((ref) => AppSettingsNotifier.forTesting(
                   _InMemoryAppDao(),
@@ -335,6 +341,7 @@ void main() {
       final container = ProviderContainer(overrides: [
         ...h.overrides,
         languageDaoProvider.overrideWithValue(_InMemoryAppDao()),
+        appDaoProviderForSettings.overrideWithValue(_InMemoryAppDao()),
         appSettingsProvider
             .overrideWith((ref) => AppSettingsNotifier.forTesting(
                   _InMemoryAppDao(),
@@ -469,6 +476,7 @@ void main() {
           appSettingsProvider.overrideWith((ref) => settingsNotifier),
           languageProvider.overrideWith((ref) => languageNotifier),
           languageDaoProvider.overrideWithValue(languageDao),
+          appDaoProviderForSettings.overrideWithValue(_InMemoryAppDao()),
         ],
       );
 
