@@ -13,8 +13,8 @@ project_id = "carjobfinance"
 [auth]
 enabled = true
 enable_signup = true
-# Matches the Supabase project. The app itself requires 8 (kMinPasswordLength).
-minimum_password_length = 6
+# The app checks the same minimum (kMinPasswordLength).
+minimum_password_length = 8
 
 [auth.email]
 enable_signup = true
