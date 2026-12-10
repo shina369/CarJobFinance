@@ -20,9 +20,10 @@
 | Publicar na Google Play: URLs públicos de privacidade e exclusão de conta, Data safety, textos e email de suporte da listagem, AAB no track interno | Consola Play (dono, ver 🙋) | — |
 
 ## 🙋 Só o dono
-- [ ] Publicar URLs públicos da política de privacidade e da exclusão de conta (`site/privacy.html`, `site/delete-account.html`) e colar o link na Play Console
+- [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (branch `gh-pages`): https://shina369.github.io/CarJobFinance/privacy.html e https://shina369.github.io/CarJobFinance/delete-account.html
+- [ ] Colar os URLs acima na Play Console (política de privacidade e página de exclusão de conta)
 - [ ] Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios (sem anúncios) na Play Console
-- [ ] Confirmar a permissão `SCHEDULE_EXACT_ALARM` e a justificação na Play Console, ou trocar por alarmes inexatos
+- [ ] Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console (decisão: manter; o código cai para alarmes inexatos se a permissão for negada)
 - [ ] Confirmar se a conta de developer exige teste fechado de 14 dias com 12 testadores antes da produção
 - [x] Criar os produtos de assinatura no Play Console: plano base anual com 7 dias grátis, app na faixa de teste interna — https://play.google.com/console
 - [x] Criar o projeto no RevenueCat: entitlement `premium` e offering com o plano anual — https://app.revenuecat.com/
