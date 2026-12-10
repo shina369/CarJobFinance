@@ -1,13 +1,15 @@
 # Project Status — CarJobFinance
 
-> Atualizado: 2026-12-10 | Branch: master | Deploy: nenhum confirmado (versão 1.0.0+8 preparada)
+> Atualizado: 2026-12-10 | Branch: master | Deploy: nenhum confirmado (versão 1.0.0+9 preparada)
 
 ## ✅ Feito (Production-Ready)
 - [x] Premium: limite de lembretes gratuitos e personalização bloqueada para quem não é premium (PR #4)
+- [x] Premium em produção: produtos no Play Console, entitlement e offering no RevenueCat, webhook para a Edge Function e teste de compra no Android (itens do dono concluídos)
 - [x] Premium: exportação CSV e PDF bloqueada para quem não é premium, com relatórios de exemplo desfocados
 - [x] Premium: aviso de renovação automática e de eliminação de conta no paywall
 - [x] Premium: se a loja não responder, o entitlement resolve após timeout
 - [x] Versão 1.0.0+8 (PR #5)
+- [x] Versão 1.0.0+9 (`61433ba`)
 - [x] Finais de linha LF para ficheiros Swift (PR #6)
 - [x] Capturas de ecrã de telemóvel da Play Store atualizadas (`store_assets/screenshots`)
 - [x] Testes: `settings_page_test` deixa de criar `AppDatabase` real (sem aviso do drift nesse ficheiro)
@@ -15,9 +17,13 @@
 ## 🚧 Em Progresso / Próximo
 | Item | Blocker | ETA |
 |------|---------|-----|
-| Premium em produção: produtos, RevenueCat e webhook | Contas Play Console e RevenueCat (dono, ver 🙋) | — |
+| Publicar na Google Play: URLs públicos de privacidade e exclusão de conta, Data safety, textos e email de suporte da listagem, AAB no track interno | Consola Play (dono, ver 🙋) | — |
 
 ## 🙋 Só o dono
+- [ ] Publicar URLs públicos da política de privacidade e da exclusão de conta (`site/privacy.html`, `site/delete-account.html`) e colar o link na Play Console
+- [ ] Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios (sem anúncios) na Play Console
+- [ ] Confirmar a permissão `SCHEDULE_EXACT_ALARM` e a justificação na Play Console, ou trocar por alarmes inexatos
+- [ ] Confirmar se a conta de developer exige teste fechado de 14 dias com 12 testadores antes da produção
 - [x] Criar os produtos de assinatura no Play Console: plano base anual com 7 dias grátis, app na faixa de teste interna — https://play.google.com/console
 - [x] Criar o projeto no RevenueCat: entitlement `premium` e offering com o plano anual — https://app.revenuecat.com/
 - [x] Configurar o webhook do RevenueCat para a Edge Function do Supabase e guardar as chaves no `.env` local e nos secrets do Supabase (nunca no repositório)
