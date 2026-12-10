@@ -13,8 +13,8 @@ project_id = "carjobfinance"
 [auth]
 enabled = true
 enable_signup = true
-# The app checks the same minimum (kMinPasswordLength).
-minimum_password_length = 8
+# Matches the Supabase project. The app itself requires 8 (kMinPasswordLength).
+minimum_password_length = 6
 
 [auth.email]
 enable_signup = true
@@ -24,7 +24,7 @@ double_confirm_changes = true
 secure_password_change = false
 max_frequency = "60s"
 # The app accepts 6 to 10 digits (isValidCode).
-otp_length = 6
+otp_length = 8
 otp_expiry = 3600
 
 # Subjects are limited to 255 characters, so they stay on one line. Keep the
