@@ -85,7 +85,7 @@ class SettingsPage extends ConsumerWidget {
                       ),
                       title: Text(tr('settings.currency')),
                       subtitle: Text(
-                        '${currency.symbol}  ${currency.displayName}',
+                        '${currency.symbol}  ${currency.nameIn(tr)}',
                         style: const TextStyle(fontSize: 13),
                       ),
                       trailing: const Icon(Icons.chevron_right),

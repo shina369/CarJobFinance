@@ -21,7 +21,6 @@ import '../../../support/auth_test_support.dart';
 const _brl = AppCurrency(
   code: 'BRL',
   symbol: 'R\$',
-  displayName: 'Real',
   formatTag: 'pt_BR',
 );
 

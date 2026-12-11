@@ -10,7 +10,6 @@ class AppCurrency {
   const AppCurrency({
     required this.code,
     required this.symbol,
-    required this.displayName,
     required this.formatTag,
   });
 
@@ -20,11 +19,11 @@ class AppCurrency {
   /// Display symbol (e.g. 'R$', '€').
   final String symbol;
 
-  /// Display name, localized to its own language (e.g. 'Real brasileiro').
-  final String displayName;
-
   /// BCP 47 tag used ONLY for [NumberFormat] separators. Not an app locale.
   final String formatTag;
+
+  /// Name in the language resolved by [tr], via the `currency.<code>` key.
+  String nameIn(String Function(String key) tr) => tr('currency.$code');
 
   @override
   bool operator ==(Object other) =>
@@ -33,15 +32,13 @@ class AppCurrency {
           runtimeType == other.runtimeType &&
           code == other.code &&
           symbol == other.symbol &&
-          displayName == other.displayName &&
           formatTag == other.formatTag;
 
   @override
-  int get hashCode => Object.hash(code, symbol, displayName, formatTag);
+  int get hashCode => Object.hash(code, symbol, formatTag);
 
   @override
-  String toString() =>
-      'AppCurrency($code, $symbol, $displayName, format: $formatTag)';
+  String toString() => 'AppCurrency($code, $symbol, format: $formatTag)';
 }
 
 /// The full catalog, one entry per country in [COUNTRIES].
@@ -52,61 +49,51 @@ const List<AppCurrency> SUPPORTED_CURRENCIES = [
   AppCurrency(
     code: 'BRL',
     symbol: r'R$',
-    displayName: 'Real brasileiro',
     formatTag: 'pt_BR',
   ),
   AppCurrency(
     code: 'EUR',
     symbol: '€',
-    displayName: 'Euro',
     formatTag: 'pt_PT',
   ),
   AppCurrency(
     code: 'MXN',
     symbol: r'$',
-    displayName: 'Peso mexicano',
     formatTag: 'es_MX',
   ),
   AppCurrency(
     code: 'COP',
     symbol: r'$',
-    displayName: 'Peso colombiano',
     formatTag: 'es_CO',
   ),
   AppCurrency(
     code: 'CLP',
     symbol: r'$',
-    displayName: 'Peso chileno',
     formatTag: 'es_CL',
   ),
   AppCurrency(
     code: 'ARS',
     symbol: r'$',
-    displayName: 'Peso argentino',
     formatTag: 'es_AR',
   ),
   AppCurrency(
     code: 'USD',
     symbol: r'$',
-    displayName: 'Dólar americano',
     formatTag: 'en_US',
   ),
   AppCurrency(
     code: 'EUR',
     symbol: '€',
-    displayName: 'Euro',
     formatTag: 'es_ES',
   ),
   AppCurrency(
     code: 'IDR',
     symbol: 'Rp',
-    displayName: 'Rupiah',
     formatTag: 'id_ID',
   ),
   AppCurrency(
     code: 'INR',
     symbol: '₹',
-    displayName: 'Rupia indiana',
     formatTag: 'hi_IN',
   ),
 ];

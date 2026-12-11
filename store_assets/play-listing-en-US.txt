@@ -1,0 +1,36 @@
+TITLE (max. 30 characters)
+CarJob - Driver Finances
+
+SHORT DESCRIPTION (max. 80 characters)
+Track earnings, expenses and rides. See your profit by day, week and month.
+
+FULL DESCRIPTION (max. 4000 characters)
+
+CarJob - Driver Finances is the app for rideshare drivers who want to know how much they actually keep at the end of the day.
+
+Log every ride and every expense in a few taps and follow the results on the dashboard.
+
+Features
+• Dashboard with daily, weekly and monthly summaries of earnings, expenses and profit
+• Rides with fare, distance, time, platform and ride type
+• Expenses by category, such as fuel, maintenance, car wash and food, with the option to mark them as recurring
+• Reminders to log your day (limited on the free plan)
+• Languages: Portuguese, English, Spanish and Hindi. Currencies from many countries
+
+Premium (subscription)
+• Full earnings and expense reports
+• CSV and PDF export
+• Month-by-month profit goals
+• Cloud backup linked to your account
+• Unlimited, customizable reminders
+
+The annual subscription includes a 7-day free trial. After the trial, it renews automatically until canceled in Google Play. The price is shown before you confirm the purchase.
+
+Privacy
+• Your records stay on your device.
+• To use the app, you create an account with email and password. Cloud backup, when enabled, is stored in your account.
+• No ads and no tracking.
+• Privacy policy: https://shina369.github.io/carjobfinance-site/privacy.html
+• Account deletion: https://shina369.github.io/carjobfinance-site/delete-account.html
+
+CarJob - Driver Finances is an organization tool. It does not provide financial, accounting or tax advice, and it is not affiliated with transportation platforms.
