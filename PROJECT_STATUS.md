@@ -20,7 +20,7 @@
 ## 🚧 Em Progresso / Próximo
 | Item | Blocker | ETA |
 |------|---------|-----|
-| Publicar na Google Play | Análise do pedido de acesso à produção pelo Google (dono recebe aviso por e-mail) | até 2026-12-18 |
+| Aguardando o Google analisar o pedido de acesso à produção | Análise do Google (até 7 dias) | 2026-12-18 |
 
 ## 🙋 Só o dono
 - [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (repositório `carjobfinance-site`): https://shina369.github.io/carjobfinance-site/privacy.html e https://shina369.github.io/carjobfinance-site/delete-account.html
