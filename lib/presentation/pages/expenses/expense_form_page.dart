@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:uuid/uuid.dart';
 import '../../../core/constants/app_constants.dart';
 import '../../../core/l10n/currency_provider.dart' as currency_pkg;
+import '../../../core/l10n/expense_category_labels.dart';
 import '../../../core/l10n/language_provider.dart';
 import '../../../core/l10n/strings.dart';
 import '../../../presentation/controllers/controllers.dart';
@@ -203,7 +204,11 @@ class _ExpenseFormPageState extends ConsumerState<ExpenseFormPage> {
                 prefixIcon: Icon(Icons.category_outlined),
               ),
               items: AppConstants.expenseCategories.map((category) {
-                return DropdownMenuItem(value: category, child: Text(category));
+                return DropdownMenuItem(
+                  value: category,
+                  child: Text(localizedExpenseCategory(
+                      category, (key) => lang.tr(key))),
+                );
               }).toList(),
               onChanged: (value) {
                 if (value != null) setState(() => _selectedCategory = value);

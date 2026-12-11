@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/finance/commission.dart';
 import '../../../core/l10n/currency_provider.dart' as currency_pkg;
+import '../../../core/l10n/expense_category_labels.dart';
 import '../../../core/l10n/language_provider.dart';
 import '../../../core/l10n/languages.dart';
 import '../../../core/l10n/platforms_provider.dart';
@@ -50,6 +51,8 @@ class ExpensesPage extends ConsumerWidget {
           ListSortFilterActions(
             options: options,
             filterOptions: filterValues(allExpenses.map((e) => e.category)),
+            filterLabel: (category) =>
+                localizedExpenseCategory(category, (key) => lang.tr(key)),
             onChanged: setOptions,
             lang: lang,
           ),
@@ -268,6 +271,7 @@ class ExpenseCard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final currency = ref.watch(currency_pkg.appCurrencyProvider);
+    final lang = ref.watch(appLanguageProvider);
     return Card(
       margin: const EdgeInsets.only(bottom: 12),
       child: ListTile(
@@ -278,7 +282,8 @@ class ExpenseCard extends ConsumerWidget {
             color: Theme.of(context).colorScheme.error,
           ),
         ),
-        title: Text(expense.category),
+        title: Text(
+            localizedExpenseCategory(expense.category, (key) => lang.tr(key))),
         subtitle: Text(expense.formattedDate),
         trailing: Text(
           LocalizedCurrency.formatFor(expense.amount, currency),

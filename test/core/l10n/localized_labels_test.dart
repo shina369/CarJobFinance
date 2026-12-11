@@ -1,5 +1,6 @@
 import 'package:carjobfinance/core/constants/app_constants.dart';
 import 'package:carjobfinance/core/l10n/currencies.dart';
+import 'package:carjobfinance/core/l10n/expense_category_labels.dart';
 import 'package:carjobfinance/core/l10n/ride_type_labels.dart';
 import 'package:carjobfinance/core/l10n/strings.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -42,6 +43,54 @@ void main() {
         for (final type in types) {
           expect(localizedRideType(type, _trFor(tag)), isNot(type),
               reason: '$tag/$type');
+        }
+      }
+    });
+  });
+
+  group('localizedExpenseCategory', () {
+    test('translates the stored Portuguese category for display', () {
+      expect(localizedExpenseCategory('Combustível', _trFor('en_US')), 'Fuel');
+      expect(localizedExpenseCategory('Pedágio', _trFor('es_MX')), 'Peajes');
+      expect(
+          localizedExpenseCategory('Lavagem', _trFor('id_ID')), 'Cuci mobil');
+      expect(localizedExpenseCategory('Seguro', _trFor('hi_IN')), 'बीमा');
+    });
+
+    test('keeps the stored value in pt_BR', () {
+      for (final category in AppConstants.expenseCategories) {
+        expect(localizedExpenseCategory(category, _trFor('pt_BR')), category);
+      }
+    });
+
+    test('uses the Portugal wording in pt_PT', () {
+      expect(localizedExpenseCategory('Pedágio', _trFor('pt_PT')), 'Portagem');
+      expect(localizedExpenseCategory('IPVA/Licenciamento', _trFor('pt_PT')),
+          'IUC/Licenciamento');
+    });
+
+    test('shows an unknown stored value unchanged', () {
+      expect(localizedExpenseCategory('Outro', _trFor('en_US')), 'Outro');
+    });
+
+    test('every non-Portuguese language translates the categories that differ',
+        () {
+      const tags = [
+        'en_US',
+        'es_MX',
+        'es_CO',
+        'es_CL',
+        'es_AR',
+        'es_ES',
+        'id_ID',
+        'hi_IN',
+      ];
+      for (final tag in tags) {
+        for (final category
+            in AppConstants.expenseCategories.where((c) => c != 'Seguro')) {
+          expect(
+              localizedExpenseCategory(category, _trFor(tag)), isNot(category),
+              reason: '$tag/$category');
         }
       }
     });

@@ -1,0 +1,36 @@
+JUDUL (maks. 30 karakter)
+CarJob - Driver Finances
+
+DESKRIPSI SINGKAT (maks. 80 karakter)
+Catat perjalanan dan pengeluaran. Pantau laba harian, mingguan, dan bulanan.
+
+DESKRIPSI LENGKAP (maks. 4000 karakter)
+
+CarJob - Driver Finances adalah aplikasi untuk pengemudi aplikasi transportasi yang ingin tahu berapa yang benar-benar mereka simpan di akhir hari.
+
+Catat setiap perjalanan dan setiap pengeluaran hanya dengan beberapa ketukan, lalu pantau hasilnya di dasbor.
+
+Fitur
+• Dasbor dengan ringkasan harian, mingguan, dan bulanan untuk pendapatan, pengeluaran, dan laba
+• Perjalanan dengan tarif, jarak, waktu, platform, dan jenis perjalanan
+• Pengeluaran per kategori, seperti bahan bakar, perawatan, cuci mobil, dan makanan, dengan opsi menandainya sebagai berulang
+• Pengingat untuk mencatat hari Anda (terbatas di paket gratis)
+• Bahasa: Portugis, Inggris, Spanyol, dan Hindi. Mata uang dari banyak negara
+
+Premium (langganan)
+• Laporan lengkap pendapatan dan pengeluaran
+• Ekspor CSV dan PDF
+• Target laba bulan demi bulan
+• Cadangan cloud yang terhubung ke akun Anda
+• Pengingat tanpa batas dan dapat disesuaikan
+
+Langganan tahunan menyertakan uji coba gratis 7 hari. Setelah uji coba, langganan diperpanjang otomatis hingga dibatalkan di Google Play. Harga ditampilkan sebelum Anda mengonfirmasi pembelian.
+
+Privasi
+• Catatan Anda tetap tersimpan di perangkat Anda.
+• Untuk menggunakan aplikasi, Anda membuat akun dengan email dan kata sandi. Cadangan cloud, jika diaktifkan, disimpan di akun Anda.
+• Tanpa iklan dan tanpa pelacakan.
+• Kebijakan privasi: https://shina369.github.io/carjobfinance-site/privacy.html
+• Penghapusan akun: https://shina369.github.io/carjobfinance-site/delete-account.html
+
+CarJob - Driver Finances adalah alat bantu pengorganisasian. Aplikasi ini tidak memberikan nasihat keuangan, akuntansi, atau pajak, dan tidak berafiliasi dengan platform transportasi mana pun.
