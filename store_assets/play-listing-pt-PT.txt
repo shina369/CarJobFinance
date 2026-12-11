@@ -1,0 +1,36 @@
+TÍTULO (máx. 30 caracteres)
+CarJob - Driver Finances
+
+DESCRIÇÃO CURTA (máx. 80 caracteres)
+Controle ganhos, despesas e corridas. Veja o que sobra por dia, semana e mês.
+
+DESCRIÇÃO COMPLETA (máx. 4000 caracteres)
+
+CarJob - Driver Finances é a aplicação para motoristas de TVDE que querem saber quanto realmente fica no fim do dia.
+
+Registe cada corrida e cada despesa em poucos toques e acompanhe o resultado no painel.
+
+Funcionalidades
+• Painel com resumo diário, semanal e mensal de ganhos, despesas e lucro
+• Corridas com valor, quilometragem, tempo, plataforma e tipo de corrida
+• Despesas por categoria, como combustível, manutenção, lavagem e alimentação, com opção de despesa recorrente
+• Lembretes para registar o seu dia (com limite no plano gratuito)
+• Idiomas: português, inglês, espanhol e hindi. Moedas de vários países
+
+Premium (subscrição)
+• Relatórios completos de ganhos e despesas
+• Exportação em CSV e PDF
+• Metas de lucro mês a mês
+• Cópia de segurança na nuvem associada à sua conta
+• Lembretes ilimitados e personalizáveis
+
+A subscrição anual inclui 7 dias grátis. Depois do período de teste, renova-se automaticamente até ser cancelada na Google Play. O preço é mostrado antes de confirmar a compra.
+
+Privacidade
+• Os seus registos ficam no seu dispositivo.
+• Para usar a aplicação, cria uma conta com e-mail e palavra-passe. A cópia de segurança na nuvem, quando ativa, fica na sua conta.
+• Sem anúncios nem rastreamento.
+• Política de privacidade: https://shina369.github.io/carjobfinance-site/privacy.html
+• Eliminação de conta: https://shina369.github.io/carjobfinance-site/delete-account.html
+
+O CarJob - Driver Finances é uma ferramenta de organização. Não oferece consultoria financeira, contabilística ou fiscal, e não tem vínculo com plataformas de transporte.
