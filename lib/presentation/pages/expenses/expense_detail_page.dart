@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../../core/l10n/currency_provider.dart' as currency_pkg;
+import '../../../core/l10n/expense_category_labels.dart';
 import '../../../core/l10n/language_provider.dart';
 import '../../../core/l10n/strings.dart';
 import '../../../core/settings/locale_helper.dart';
@@ -120,7 +121,8 @@ class _ExpenseDetails extends ConsumerWidget {
           children: [
             DetailRow(
               label: lang.tr('expenses.fieldCategory'),
-              value: expense.category,
+              value: localizedExpenseCategory(
+                  expense.category, (key) => lang.tr(key)),
             ),
             DetailRow(
               label: lang.tr('expenses.fieldDate'),

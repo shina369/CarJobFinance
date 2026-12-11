@@ -12,6 +12,7 @@ class ListSortFilterActions extends StatelessWidget {
     required this.filterOptions,
     required this.onChanged,
     required this.lang,
+    this.filterLabel,
   });
 
   final ListViewOptions options;
@@ -20,6 +21,9 @@ class ListSortFilterActions extends StatelessWidget {
   final List<String> filterOptions;
   final ValueChanged<ListViewOptions> onChanged;
   final AppLanguage lang;
+
+  /// Text shown for a filter value; defaults to the stored value itself.
+  final String Function(String value)? filterLabel;
 
   static const _allKey = '\u0000all';
 
@@ -60,7 +64,8 @@ class ListSortFilterActions extends StatelessWidget {
           itemBuilder: (_) => [
             checked(_allKey, lang.tr('list.filterAll'), !active),
             for (final value in filterOptions)
-              checked(value, value, options.filter == value),
+              checked(value, filterLabel?.call(value) ?? value,
+                  options.filter == value),
           ],
         ),
         PopupMenuButton<ListSort>(
