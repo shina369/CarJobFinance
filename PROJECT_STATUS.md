@@ -1,6 +1,6 @@
 # Project Status — CarJobFinance
 
-> Atualizado: 2026-12-10 | Branch: master | Deploy: nenhum confirmado (versão 1.0.0+9 preparada)
+> Atualizado: 2026-12-11 | Branch: master | Deploy: nenhum confirmado (versão 1.0.0+9 preparada)
 
 ## ✅ Feito (Production-Ready)
 - [x] Premium: limite de lembretes gratuitos e personalização bloqueada para quem não é premium (PR #4)
@@ -26,7 +26,7 @@
 - [x] Colar os URLs acima na Play Console (política de privacidade e página de exclusão de conta)
 - [x] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
 - [x] Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios (sem anúncios) na Play Console
-- [ ] Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console (decisão: manter; o código cai para alarmes inexatos se a permissão for negada)
+- [x] Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console (decisão: manter; o código cai para alarmes inexatos se a permissão for negada)
 - [ ] Enviar o AAB (`flutter build appbundle --release`) para a faixa de teste interna — https://play.google.com/console
 - [x] Confirmar se a conta de developer exige teste fechado de 14 dias com 12 testadores antes da produção (pedido de acesso à produção já disponível no Play Console)
 - [x] Criar os produtos de assinatura no Play Console: plano base anual com 7 dias grátis, app na faixa de teste interna — https://play.google.com/console
