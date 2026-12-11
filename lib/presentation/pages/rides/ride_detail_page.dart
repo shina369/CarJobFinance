@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../../core/l10n/currency_provider.dart' as currency_pkg;
 import '../../../core/l10n/language_provider.dart';
+import '../../../core/l10n/ride_type_labels.dart';
 import '../../../core/l10n/strings.dart';
 import '../../../core/settings/locale_helper.dart';
 import '../../../domain/entities/ride.dart' as entity_ride;
@@ -105,7 +106,7 @@ class _RideDetails extends ConsumerWidget {
                     style: theme.textTheme.bodyMedium),
                 const SizedBox(height: 16),
                 Text(
-                  '${ride.formattedDate} • ${ride.formattedTime} • ${ride.rideType}',
+                  '${ride.formattedDate} • ${ride.formattedTime} • ${localizedRideType(ride.rideType, (key) => lang.tr(key))}',
                   style: theme.textTheme.bodyMedium?.copyWith(
                     color: theme.colorScheme.onSurfaceVariant,
                   ),

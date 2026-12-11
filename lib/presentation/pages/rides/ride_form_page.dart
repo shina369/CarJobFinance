@@ -9,6 +9,7 @@ import '../../../core/finance/commission.dart';
 import '../../../core/l10n/currency_provider.dart' as currency_pkg;
 import '../../../core/l10n/language_provider.dart';
 import '../../../core/l10n/platforms_provider.dart';
+import '../../../core/l10n/ride_type_labels.dart';
 import '../../../core/l10n/strings.dart';
 import '../../../core/settings/app_settings_notifier.dart';
 import '../../../core/settings/country_data.dart';
@@ -360,7 +361,10 @@ class _RideFormPageState extends ConsumerState<RideFormPage> {
                 prefixIcon: Icon(Icons.star_outline),
               ),
               items: AppConstants.rideTypes.map((type) {
-                return DropdownMenuItem(value: type, child: Text(type));
+                return DropdownMenuItem(
+                  value: type,
+                  child: Text(localizedRideType(type, (key) => lang.tr(key))),
+                );
               }).toList(),
               onChanged: (value) {
                 if (value != null) setState(() => _selectedRideType = value);

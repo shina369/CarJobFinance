@@ -1,0 +1,36 @@
+TÍTULO (máx. 30 caracteres)
+CarJob - Driver Finances
+
+DESCRIPCIÓN CORTA (máx. 80 caracteres)
+Controla ganancias, gastos y viajes. Ve tu utilidad por día, semana y mes.
+
+DESCRIPCIÓN COMPLETA (máx. 4000 caracteres)
+
+CarJob - Driver Finances es la app para conductores de aplicaciones que quieren saber cuánto les queda realmente al final del día.
+
+Registra cada viaje y cada gasto en pocos toques y sigue el resultado en el panel.
+
+Funciones
+• Panel con resumen diario, semanal y mensual de ganancias, gastos y utilidad
+• Viajes con tarifa, distancia, tiempo, plataforma y tipo de viaje
+• Gastos por categoría, como combustible, mantenimiento, lavado y alimentación, con opción de marcarlos como recurrentes
+• Recordatorios para registrar tu día (con límite en el plan gratuito)
+• Idiomas: portugués, inglés, español e hindi. Monedas de varios países
+
+Premium (suscripción)
+• Informes completos de ganancias y gastos
+• Exportación en CSV y PDF
+• Metas de utilidad mes a mes
+• Respaldo en la nube vinculado a tu cuenta
+• Recordatorios ilimitados y personalizados
+
+La suscripción anual incluye 7 días de prueba gratis. Después del período de prueba, se renueva automáticamente hasta que la canceles en Google Play. El precio se muestra antes de que confirmes la compra.
+
+Privacidad
+• Tus registros se quedan en tu dispositivo.
+• Para usar la app, creas una cuenta con correo y contraseña. El respaldo en la nube, cuando está activo, queda en tu cuenta.
+• No hay anuncios ni rastreo.
+• Política de privacidad: https://shina369.github.io/carjobfinance-site/privacy.html
+• Eliminación de cuenta: https://shina369.github.io/carjobfinance-site/delete-account.html
+
+CarJob - Driver Finances es una herramienta de organización. No ofrece asesoría financiera, contable ni tributaria, y no tiene vínculo con plataformas de transporte.

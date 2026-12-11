@@ -82,7 +82,8 @@ class CurrencyPickerPage extends ConsumerWidget {
       title: lang.tr('settings.chooseCurrency'),
       options: SUPPORTED_CURRENCIES,
       selected: current,
-      labelOf: (currency) => '${currency.symbol}  ${currency.displayName}',
+      labelOf: (currency) =>
+          '${currency.symbol}  ${currency.nameIn((key) => lang.tr(key))}',
       onSelected: (currency) =>
           ref.read(currencyProvider.notifier).setCurrency(currency),
     );
