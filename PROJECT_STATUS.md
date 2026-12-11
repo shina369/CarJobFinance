@@ -1,6 +1,6 @@
 # Project Status — CarJobFinance
 
-> Atualizado: 2026-12-11 | Branch: master | Deploy: nenhum confirmado (versão 1.0.0+9 preparada)
+> Atualizado: 2026-12-11 | Branch: master | Deploy: faixa de teste interno (versão 1.0.0+10)
 
 ## ✅ Feito (Production-Ready)
 - [x] Premium: limite de lembretes gratuitos e personalização bloqueada para quem não é premium (PR #4)
@@ -10,6 +10,7 @@
 - [x] Premium: se a loja não responder, o entitlement resolve após timeout
 - [x] Versão 1.0.0+8 (PR #5)
 - [x] Versão 1.0.0+9 (`61433ba`)
+- [x] Versão 1.0.0+10 (PR #30), disponível na faixa de teste interno desde 2026-12-11
 - [x] Finais de linha LF para ficheiros Swift (PR #6)
 - [x] Capturas de ecrã de telemóvel da Play Store atualizadas (`store_assets/screenshots`)
 - [x] Testes: `settings_page_test` deixa de criar `AppDatabase` real (sem aviso do drift nesse ficheiro)
@@ -27,7 +28,8 @@
 - [x] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
 - [x] Preencher Data safety, classificação de conteúdo, público-alvo e declaração de anúncios (sem anúncios) na Play Console
 - [x] Justificar a permissão `SCHEDULE_EXACT_ALARM` na Play Console (decisão: manter; o código cai para alarmes inexatos se a permissão for negada)
-- [ ] Enviar o AAB (`flutter build appbundle --release`) para a faixa de teste interna — https://play.google.com/console
+- [x] Enviar o AAB (`flutter build appbundle --release`) para a faixa de teste interna — https://play.google.com/console
+- [x] Preencher as notas da versão na faixa de teste interno (1.0.0+10)
 - [x] Confirmar se a conta de developer exige teste fechado de 14 dias com 12 testadores antes da produção (pedido de acesso à produção já disponível no Play Console)
 - [x] Criar os produtos de assinatura no Play Console: plano base anual com 7 dias grátis, app na faixa de teste interna — https://play.google.com/console
 - [x] Criar o projeto no RevenueCat: entitlement `premium` e offering com o plano anual — https://app.revenuecat.com/
@@ -49,7 +51,7 @@ Sem itens.
 | Métrica | Valor | Meta |
 |---------|-------|------|
 | Testes | 420 a passar (`flutter test`, 2026-12-10) | todos a passar |
-| Análise | `flutter analyze` sem issues (2026-12-10) | sem issues |
+| Análise | `flutter analyze` sem issues (2026-12-11) | sem issues |
 
 ## 🏗️ Decisões de Arquitetura Pendentes
 Nenhuma registada.
