@@ -1,6 +1,6 @@
 # Project Status — CarJobFinance
 
-> Atualizado: 2026-12-11 | Branch: master | Deploy: faixa de teste interno (versão 1.0.0+10)
+> Atualizado: 2026-12-11 | Branch: master | Deploy: faixa de teste interno (versão 1.0.0+10); pedido de produção enviado em 2026-12-11
 
 ## ✅ Feito (Production-Ready)
 - [x] Premium: limite de lembretes gratuitos e personalização bloqueada para quem não é premium (PR #4)
@@ -20,7 +20,7 @@
 ## 🚧 Em Progresso / Próximo
 | Item | Blocker | ETA |
 |------|---------|-----|
-| Publicar na Google Play | Consola Play (dono, ver 🙋) | — |
+| Publicar na Google Play | Análise do pedido de acesso à produção pelo Google (dono recebe aviso por e-mail) | até 2026-12-18 |
 
 ## 🙋 Só o dono
 - [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (repositório `carjobfinance-site`): https://shina369.github.io/carjobfinance-site/privacy.html e https://shina369.github.io/carjobfinance-site/delete-account.html
@@ -31,6 +31,7 @@
 - [x] Enviar o AAB (`flutter build appbundle --release`) para a faixa de teste interna — https://play.google.com/console
 - [x] Preencher as notas da versão na faixa de teste interno (1.0.0+10)
 - [x] Confirmar se a conta de developer exige teste fechado de 14 dias com 12 testadores antes da produção (pedido de acesso à produção já disponível no Play Console)
+- [x] Enviar o pedido de acesso à produção no Play Console (2026-12-11, 13:12); o Google analisa em até 7 dias e avisa o dono por e-mail
 - [x] Criar os produtos de assinatura no Play Console: plano base anual com 7 dias grátis, app na faixa de teste interna — https://play.google.com/console
 - [x] Criar o projeto no RevenueCat: entitlement `premium` e offering com o plano anual — https://app.revenuecat.com/
 - [x] Configurar o webhook do RevenueCat para a Edge Function do Supabase e guardar as chaves no `.env` local e nos secrets do Supabase (nunca no repositório)
