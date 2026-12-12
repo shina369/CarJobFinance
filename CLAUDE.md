@@ -188,11 +188,17 @@ dev_dependencies:
 
 ## Comando do dono: "perfeito"
 
-Quando o dono responder apenas "perfeito" (nada mais na mensagem) depois de uma mudança ou verificação, faça o seguinte:
+Quando o dono responder apenas "perfeito" (nada mais na mensagem) depois de uma mudança ou verificação, esse "perfeito" é a autorização para o merge:
 
-1. Veja `git status`. Adicione só os arquivos que fazem parte da mudança. Nunca adicione `.env`, `.env.local` ou qualquer arquivo com segredos.
-2. Faça commit na branch atual com mensagem convencional, terminando com a linha de atribuição da sessão.
-3. Faça push da branch.
-4. Abra um pull request para `master` e faça o merge. Nunca faça push direto na `master`.
+1. Atualize o `PROJECT_STATUS.md`: passe a tarefa para "Feito" com `[x]`, tire-a de "Em Progresso / Próximo" e do Backlog e ajuste a data em "Atualizado". Tarefa de "Só o dono" marca-se `[x]` na própria secção.
+2. Veja `git status`. Adicione só os arquivos da mudança, mais o `PROJECT_STATUS.md`. Nunca adicione `.env`, `.env.local` ou arquivos com segredos.
+3. Se houver mudanças por commitar e a branch atual for `master`, crie antes uma branch. Faça commit (mensagem convencional + linha de atribuição da sessão) e push. Nunca faça push direto na `master`.
+4. Abra um pull request para `master`, se ainda não existir.
+5. Espere os checks terminarem (`gh pr checks <n> --watch`) e faça o merge. Se não houver mudanças locais porque o trabalho já está em PR, faça o merge só dos PRs abertos ou relatados nesta conversa.
+6. Depois do merge, volte à `master`, faça `git pull --ff-only` e confira os checks dela. Se falharem, avise o dono.
 
-Pare e avise o dono em vez de continuar se: `git status` mostrar mudanças que ele não esperava; alguma verificação falhar; a branch atual for `master`; ou a mensagem tiver qualquer coisa além de "perfeito". Outros textos precisam de instrução própria.
+Um check que falha não bloqueia o merge se as três forem verdade: passa na `master`, também falhou em PRs já integrados e o PR não toca nos arquivos do componente desse check. Diga qual foi.
+
+Conflito só no `PROJECT_STATUS.md`: resolva mantendo as duas versões dos itens e continue.
+
+Pare e avise o dono apenas se: houver mudanças locais que ele não esperava; um check ou teste falhar fora da exceção acima; houver conflito noutro arquivo; ou a mensagem tiver qualquer coisa além de "perfeito". O `automatiz_prompt.md` continua sem fazer merge durante a execução; o "perfeito" dado depois autoriza os PRs dele.
