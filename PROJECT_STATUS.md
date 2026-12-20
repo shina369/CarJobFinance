@@ -1,6 +1,6 @@
 # Project Status — CarJobFinance
 
-> Atualizado: 2026-12-11 | Branch: master | Deploy: faixa de teste interno (versão 1.0.0+10); pedido de produção enviado em 2026-12-11
+> Atualizado: 2026-12-20 | Branch: master | Deploy: faixa de teste interno (versão 1.0.0+10); pedido de produção enviado em 2026-12-11
 
 ## ✅ Feito (Production-Ready)
 - [x] Premium: limite de lembretes gratuitos e personalização bloqueada para quem não é premium (PR #4)
@@ -21,6 +21,8 @@
 | Item | Blocker | ETA |
 |------|---------|-----|
 | Aguardando o Google analisar o pedido de acesso à produção | Análise do Google (até 7 dias) | 2026-12-18 |
+
+  - Quando o Google responder: se aprovar, publicar em produção a versão 1.0.0+10 que está na faixa de teste; se pedir mudanças, corrigi-las e enviar o pedido de novo.
 
 ## 🙋 Só o dono
 - [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (repositório `carjobfinance-site`): https://shina369.github.io/carjobfinance-site/privacy.html e https://shina369.github.io/carjobfinance-site/delete-account.html
