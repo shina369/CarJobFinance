@@ -1,6 +1,6 @@
 # Project Status — CarJobFinance
 
-> Atualizado: 2026-12-28 | Branch: master | Deploy: faixa de teste interno (versão 1.0.0+10); primeiro pedido de produção (2026-12-11) recusado; segundo preenchido, por enviar
+> Atualizado: 2026-12-28 | Branch: master | Deploy: faixa de teste interno (versão 1.0.0+10); primeiro pedido de produção (2026-12-11) recusado; segundo enviado em 2026-12-28
 
 ## ✅ Feito (Production-Ready)
 - [x] Premium: limite de lembretes gratuitos e personalização bloqueada para quem não é premium (PR #4)
@@ -18,13 +18,16 @@
 - [x] Textos da listagem da Play Store em pt-BR (`store_assets/play-listing-pt-BR.txt`)
 
 ## 🚧 Em Progresso / Próximo
-Sem itens: o próximo passo está em "Só o dono".
+| Item | Blocker | ETA |
+|------|---------|-----|
+| Aguardando o Google analisar o segundo pedido de acesso à produção | Análise do Google (até 7 dias) | 2027-01-04 |
+| Aguardando o Google rever a versão 1.0.0+10 no teste fechado (Alpha) | Revisão do Google (até 7 dias) | 2027-01-04 |
 
   - Quando o Google responder ao segundo pedido: se aprovar, publicar em produção a versão 1.0.0+10; se pedir mudanças, corrigi-las e enviar o pedido de novo.
 
 ## 🙋 Só o dono
-- [ ] Enviar para revisão a versão 1.0.0+10 no teste fechado (Alpha), em "Visão geral da publicação"; os testadores ainda têm a versão 8, de 25 de novembro — https://play.google.com/console
-- [ ] Rever o segundo pedido de acesso à produção, já preenchido, e clicar em "Aplicar" (o primeiro foi recusado por precisar de mais testes) — https://play.google.com/console
+- [x] Enviar para revisão a versão 1.0.0+10 no teste fechado (Alpha) (2026-12-28) — https://play.google.com/console
+- [x] Enviar o segundo pedido de acesso à produção (2026-12-28, 14:13); o primeiro foi recusado por precisar de mais testes — https://play.google.com/console
 - [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (repositório `carjobfinance-site`): https://shina369.github.io/carjobfinance-site/privacy.html e https://shina369.github.io/carjobfinance-site/delete-account.html
 - [x] Colar os URLs acima na Play Console (política de privacidade e página de exclusão de conta)
 - [x] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
