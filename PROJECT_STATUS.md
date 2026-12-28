@@ -1,6 +1,6 @@
 # Project Status — CarJobFinance
 
-> Atualizado: 2026-12-20 | Branch: master | Deploy: faixa de teste interno (versão 1.0.0+10); pedido de produção enviado em 2026-12-11
+> Atualizado: 2026-12-28 | Branch: master | Deploy: faixa de teste interno (versão 1.0.0+10); primeiro pedido de produção (2026-12-11) recusado; segundo preenchido, por enviar
 
 ## ✅ Feito (Production-Ready)
 - [x] Premium: limite de lembretes gratuitos e personalização bloqueada para quem não é premium (PR #4)
@@ -18,13 +18,13 @@
 - [x] Textos da listagem da Play Store em pt-BR (`store_assets/play-listing-pt-BR.txt`)
 
 ## 🚧 Em Progresso / Próximo
-| Item | Blocker | ETA |
-|------|---------|-----|
-| Aguardando o Google analisar o pedido de acesso à produção | Análise do Google (até 7 dias) | 2026-12-18 |
+Sem itens: o próximo passo está em "Só o dono".
 
-  - Quando o Google responder: se aprovar, publicar em produção a versão 1.0.0+10 que está na faixa de teste; se pedir mudanças, corrigi-las e enviar o pedido de novo.
+  - Quando o Google responder ao segundo pedido: se aprovar, publicar em produção a versão 1.0.0+10; se pedir mudanças, corrigi-las e enviar o pedido de novo.
 
 ## 🙋 Só o dono
+- [ ] Enviar para revisão a versão 1.0.0+10 no teste fechado (Alpha), em "Visão geral da publicação"; os testadores ainda têm a versão 8, de 25 de novembro — https://play.google.com/console
+- [ ] Rever o segundo pedido de acesso à produção, já preenchido, e clicar em "Aplicar" (o primeiro foi recusado por precisar de mais testes) — https://play.google.com/console
 - [x] Publicar URLs públicos da política de privacidade e da exclusão de conta via GitHub Pages (repositório `carjobfinance-site`): https://shina369.github.io/carjobfinance-site/privacy.html e https://shina369.github.io/carjobfinance-site/delete-account.html
 - [x] Colar os URLs acima na Play Console (política de privacidade e página de exclusão de conta)
 - [x] Colar os textos de `store_assets/play-listing-pt-BR.txt` na ficha da Play Console
@@ -53,8 +53,8 @@ Sem itens.
 ## 📊 Métricas / Health
 | Métrica | Valor | Meta |
 |---------|-------|------|
-| Testes | 420 a passar (`flutter test`, 2026-12-10) | todos a passar |
-| Análise | `flutter analyze` sem issues (2026-12-11) | sem issues |
+| Testes | 433 a passar (`flutter test`, 2026-12-28) | todos a passar |
+| Análise | `flutter analyze` sem issues (2026-12-28) | sem issues |
 
 ## 🏗️ Decisões de Arquitetura Pendentes
 Nenhuma registada.
